@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ГК «Русский САПР» — IT-интегратор</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="header_top">
+                <div class="header_logo">
+                    <a href="/">
+                        <img src="images/logo.png" alt="ГК Русский САПР">
+                    </a>
+                </div>
+
+                <div class="header_right">
+                    <form class="header_search" action="/search/">
+                        <input type="text" name="q" placeholder="Поиск по сайту">
+                        <button type="submit">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M12.5 11H11.71L11.43 10.73C12.41 9.59 13 8.11 13 6.5C13 2.91 10.09 0 6.5 0C2.91 0 0 2.91 0 6.5C0 10.09 2.91 13 6.5 13C8.11 13 9.59 12.41 10.73 11.43L11 11.71V12.5L16 17.49L17.49 16L12.5 11ZM6.5 11C4.01 11 2 8.99 2 6.5C2 4.01 4.01 2 6.5 2C8.99 2 11 4.01 11 6.5C11 8.99 8.99 11 6.5 11Z" fill="#999999"/>
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div class="header_contacts">
+                        <div class="header_social">
+                            <a href="#" aria-label="Rutube">
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                    <rect width="36" height="36" rx="18" fill="#404040"/>
+                                    <path d="M12 10H24V12H12V10Z" fill="white"/>
+                                    <path d="M12 17H24V19H12V17Z" fill="white"/>
+                                    <path d="M12 24H24V26H12V24Z" fill="white"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Telegram">
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                    <rect width="36" height="36" rx="18" fill="#404040"/>
+                                    <path d="M24 10L12 18L16 20L22 15L18 22L22 28L24 10Z" fill="white"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="VK">
+                                <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                    <rect width="36" height="36" rx="18" fill="#404040"/>
+                                    <path d="M19 24C13 24 10 18 10 14H14C14 18 16 20 18 21L19 15H23V19C25 18 27 16 28 14H32C31 16 29 18 27 20C29 22 31 24 32 26H28C26 24 24 22 23 22L22 26H19V24Z" fill="white"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="header_links">
+                            <a href="tel:+74957440011" class="header_phone">+7 (495) 744-00-11</a>
+                            <a href="mailto:info@rusapr.ru" class="header_email">info@rusapr.ru</a>
+                        </div>
+                        <div class="header_button">
+                            <button>Задать вопрос</button>
+                        </div>
+                    </div>
+
+                    <button class="burger-toggle" aria-label="Меню">
+                        <svg width="30" height="20" viewBox="0 0 30 20" fill="none">
+                            <rect width="30" height="2" fill="#404040"/>
+                            <rect y="9" width="30" height="2" fill="#404040"/>
+                            <rect y="18" width="30" height="2" fill="#404040"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="header_divider"></div>
+
+            <div class="header_bottom">
+                <nav class="header_nav">
+                    <ul>
+                        <li><a href="#" class="active">о компании</a></li>
+                        <li><a href="#">поставка по</a></li>
+                        <li><a href="#">услуги</a></li>
+                        <li><a href="#">обучение инженеров</a></li>
+                        <li><a href="#">клиенты</a></li>
+                        <li><a href="#">блог и новости</a></li>
+                        <li><a href="#">исследования</a></li>
+                        <li><a href="#">вебинары</a></li>
+                        <li><a href="#">контакты и реквизиты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ГЕРОЙ (БАННЕР) ===== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero_wrap">
+                <div class="hero_content">
+                    <h1 class="hero_title"><strong>Российский IT-интегратор в области САПР и ГИС</strong></h1>
+                    <div class="hero_line"></div>
+                    <p class="hero_text">Комплексная автоматизация проектной, инженерной и управленческой деятельности предприятий</p>
+                    <a href="#" class="btn_orange">Каталог ПО →</a>
+                </div>
+                <div class="hero_image">
+                    <img src="images/hero-image.png" alt="IT-интегратор">
+                </div>
+                <div class="hero_pagination">
+                    <span class="pagination_current">01</span>
+                    <span class="pagination_line"><span class="pagination_progress"></span></span>
+                    <span class="pagination_total">03</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== УСЛУГИ ===== -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2><strong>Наши услуги</strong></h2>
+                <a href="#" class="all-link">все услуги →</a>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="images/delivery-icon.svg" alt="Поставка ПО">
+                    </div>
+                    <h3><strong>Поставка ПО</strong></h3>
+                    <p>Собственное ПО и ПО вендоров. Есть технический отдел внедрения. Специалисты — инженеры с опытом работы в проектных институтах.</p>
+                    <a href="#" class="service-link">Подобрать ПО →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="images/training-icon.svg" alt="Обучение инженеров">
+                    </div>
+                    <h3><strong>Обучение инженеров</strong></h3>
+                    <p>Практико-ориентированные курсы для специалистов в области САПР и ГИС. Учитываем особенности работы с ПО. Опыт более 10 лет.</p>
+                    <a href="#" class="service-link">Выбрать курс →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="images/services-icon.svg" alt="Услуги">
+                    </div>
+                    <h3><strong>Услуги</strong></h3>
+                    <p>IT-консалтинг, системная интеграция ПО, локализация и адаптация ПО, визуализация 3D моделей, инженерные расчеты, лазерное сканирование.</p>
+                    <a href="#" class="service-link">Выбрать услугу →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПРОЕКТЫ ===== -->
+    <section class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2><strong>Проекты</strong></h2>
+                <a href="#" class="all-link">все проекты →</a>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/project1.jpg');">
+                        <div class="tags"><span>MES</span><span>Technologics</span></div>
+                        <div class="company-logo">
+                            <img src="images/lukoil.png" alt="ЛУКОЙЛ">
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h4>Внедрение почтового сервера и электронного документооборота</h4>
+                        <p class="vendor">Вендор: Нанософт</p>
+                        <p><strong>Задачи:</strong> Внедрение почтового сервера, который бы обеспечивал безопасность, а также перевод документации в электронный формат.</p>
+                        <a href="#" class="detail-link">Подробнее →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/project2.jpg');">
+                        <div class="tags"><span>MES</span><span>Technologics</span></div>
+                        <div class="company-logo">
+                            <img src="images/rgd.png" alt="РЖД">
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h4>Проект построения IT-инфраструктуры на предприятии</h4>
+                        <p><strong>Задачи:</strong> Разработка и реализация проекта по IT-инфраструктуре предприятия.</p>
+                        <a href="#" class="detail-link">Подробнее →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/project3.jpg');">
+                        <div class="tags"><span>MES</span><span>Technologics</span></div>
+                        <div class="company-logo">
+                            <img src="images/gazprom.png" alt="Газпром">
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h4>Аудит программного обеспечения</h4>
+                        <p><strong>Задачи:</strong> Полный аудит используемого ПО и лицензий, аудит и инвентаризация компьютерной техники, разработка регламентирующей документации.</p>
+                        <a href="#" class="detail-link">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== О КОМПАНИИ (как на сайте) ===== -->
+    <section class="about">
+        <div class="container">
+            <!-- Заголовок -->
+            <h2 class="about_title">О компании</h2>
+
+            <!-- Кнопка и текст в одной строке -->
+            <div class="about_top">
+                <a href="#" class="about_btn">Подробнее →</a>
+                <p class="about_text">ГК «Русский САПР» — российский IT интегратор, специализирующийся на комплексной автоматизации проектной, инженерной и управленческой деятельности предприятий. Холдинг был образован в январе 2007 года. В состав холдинга вошли российские компании — системные интеграторы и разработчики программного обеспечения в области САПР и ГИС, которые оказывают полный спектр услуг по выполнению консалтинговых работ, поставке программно-аппаратных средств, их внедрению, гарантийному и постгарантийному техническому сопровождению, обучению и переподготовке инженерного персонала.</p>
+            </div>
+
+            <!-- Блок статистики с картинкой -->
+            <div class="about_stats_block">
+                <!-- Картинка слева -->
+                <div class="about_stats_image">
+                    <img src="images/about.jpg" alt="О компании">
+                </div>
+
+                <!-- Сетка статистики: 3 сверху, 3 снизу -->
+                <div class="stats_grid">
+                    <div class="stat_card">
+                        <div class="stat_number">&gt;20</div>
+                        <div class="stat_label">Лет на рынке</div>
+                    </div>
+                    <div class="stat_card">
+                        <div class="stat_number">7520+</div>
+                        <div class="stat_label">Обучили заказчиков</div>
+                    </div>
+                    <div class="stat_card">
+                        <div class="stat_number">&gt;10</div>
+                        <div class="stat_label">Лет обучаем инженеров</div>
+                    </div>
+                    <div class="stat_card">
+                        <div class="stat_number">6060+</div>
+                        <div class="stat_label">Мест инсталированно</div>
+                    </div>
+                    <div class="stat_card">
+                        <div class="stat_number">15</div>
+                        <div class="stat_label">Филиалов в городах России</div>
+                    </div>
+                    <div class="stat_card">
+                        <div class="stat_number">350+</div>
+                        <div class="stat_label">Реализованных проектов</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ВЕБИНАРЫ ===== -->
+    <section class="webinars">
+        <div class="container">
+            <div class="section-header">
+                <h2>Вебинары и события</h2>
+                <a href="#" class="all-link">
+                    все вебинары
+                    <span class="arrow"></span>
+                </a>
+            </div>
+
+            <div class="webinar-card-new">
+                <div class="webinar-left" style="background-image: url('images/webinar-bg.jpg');">
+                    <span class="webinar-badge">Предстоящие</span>
+                    <div class="webinar-date-large">
+                        <span class="day">24</span>
+                        <span class="month-time">сентября 2024<br>в 10:00</span>
+                    </div>
+                </div>
+                <div class="webinar-content">
+                    <h3>«Настройка специальной выноски. Разнесение аксонометрической схемы в nanoCAD BIM Отопление»</h3>
+                    <p class="webinar-desc">На данном вебинаре мы продемонстрируем возможности настройки как внешнего вида для специальной выноски, так и ее информационной составляющей. Разберем как упростить и сделать более наглядной сложную аксонометрическую схему.</p>
+                    <div class="webinar-meta">
+                        <span class="meta-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="9" stroke="#404040" stroke-width="1.5"/>
+                                <path d="M10 4V10L13 13" stroke="#404040" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            Продолжительность: 1 – 1,5 часа
+                        </span>
+                        <span class="meta-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="8" r="3" fill="#404040"/>
+                                <path d="M10 19C10 19 4 13 4 8C4 4.68629 6.68629 2 10 2C13.3137 2 16 4.68629 16 8C16 13 10 19 10 19Z" stroke="#404040" stroke-width="1.5"/>
+                            </svg>
+                            Москва
+                        </span>
+                    </div>
+                    <a href="#" class="apply-btn">
+                        подать заявку
+                        <span class="arrow"></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="webinar-pagination">
+                <button class="nav-btn prev" aria-label="Предыдущий">
+                    <svg viewBox="0 0 20 20" fill="none">
+                        <path d="M15 2L7 10L15 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="pagination-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="nav-btn next" aria-label="Следующий">
+                    <svg viewBox="0 0 20 20" fill="none">
+                        <path d="M5 2L13 10L5 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== НОВОСТИ ===== -->
+    <section class="news">
+        <div class="container">
+            <div class="section-header">
+                <h2><strong>Новости</strong></h2>
+                <a href="#" class="all-link">все новости →</a>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-image" style="background-image: url('images/news-default.jpg');">
+                        <span class="date-badge">24 сентября 2024</span>
+                    </div>
+                    <div class="news-body">
+                        <h4>Присоединяйтесь к Форуму "СИЛА ПЛАТФОРМЫ" и участвуйте в конкурсе!</h4>
+                        <p>Ключевое событие в мире проектирования и цифровизации. Вас ждут уникальные возможности для повышения квалификации.</p>
+                        <a href="#" class="detail-link">Подробнее →</a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image" style="background-image: url('images/news-default.jpg');">
+                        <span class="date-badge">24 сентября 2024</span>
+                    </div>
+                    <div class="news-body">
+                        <h4>Выход версии 2024.0.0.3394 программного комплекса Смарт ЛЭП</h4>
+                        <p>АО «Бюро САПР», разработчик программного комплекса Смарт ЛЭП, информирует о выходе версии 2024.0.0.3394.</p>
+                        <a href="#" class="detail-link">Подробнее →</a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image" style="background-image: url('images/news-default.jpg');">
+                        <span class="date-badge">24 сентября 2024</span>
+                    </div>
+                    <div class="news-body">
+                        <h4>Выход версии 2024.0.0.3394 программного комплекса Смарт ЛЭП</h4>
+                        <p>АО «Бюро САПР», разработчик программного комплекса Смарт ЛЭП, информирует о выходе версии 2024.0.0.3394.</p>
+                        <a href="#" class="detail-link">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФОРМА СВЯЗИ ===== -->
+    <section class="contact">
+        <div class="container">
+            <div class="contact_wrapper">
+                <div class="contact_form">
+                    <h2><strong>Связаться с нами</strong></h2>
+                    <div class="divider"></div>
+                    <p class="contact_sub">Оставьте обращение в форме ниже, и наш менеджер свяжется с Вами в ближайшее время</p>
+                    <form>
+                        <div class="form_grid">
+                            <input type="text" placeholder="Как к Вам обращаться? *" required>
+                            <input type="text" placeholder="Организация *" required>
+                            <input type="tel" placeholder="Телефон *" required>
+                            <input type="email" placeholder="E-mail *" required>
+                            <select class="full">
+                                <option>Тема обращения</option>
+                                <option>Поставка ПО</option>
+                                <option>Обучение</option>
+                                <option>Услуги</option>
+                            </select>
+                            <textarea class="full" placeholder="Задать вопрос"></textarea>
+                        </div>
+                        <div class="form_agree">
+                            <input type="checkbox" id="agree" checked>
+                            <label for="agree">Соглашаюсь на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="form_submit">Отправить →</button>
+                    </form>
+                </div>
+                <div class="contact_image">
+                    <img src="images/contact-image.png" alt="Связаться с нами">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_grid">
+                <div class="footer_brand">
+                    <div class="footer_logo">
+                        <img src="images/logo.png" alt="ГК Русский САПР">
+                    </div>
+                    <a href="tel:+74957440011" class="footer_phone">+7 (495) 744-00-11</a>
+                    <a href="mailto:info@rusapr.ru" class="footer_email">info@rusapr.ru</a>
+                    <div class="footer_social">
+                        <a href="#" aria-label="Rutube">
+                            <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                                <rect width="42" height="42" rx="20" fill="#404040"/>
+                                <path d="M15 12H27V14H15V12Z" fill="white"/>
+                                <path d="M15 20H27V22H15V20Z" fill="white"/>
+                                <path d="M15 28H27V30H15V28Z" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Telegram">
+                            <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                                <rect width="42" height="42" rx="20" fill="#404040"/>
+                                <path d="M28 12L14 20L18 22L26 16L20 24L24 30L28 12Z" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="VK">
+                            <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                                <rect width="42" height="42" rx="20" fill="#404040"/>
+                                <path d="M22 28C14 28 10 22 10 16H14C14 20 16 22 18 23L19 17H23V21C25 20 27 18 28 16H32C31 18 29 20 27 22C29 24 31 26 32 28H28C26 26 24 24 23 24L22 28Z" fill="white"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <a href="#" class="footer_btn">Задать вопрос специалисту</a>
+                </div>
+
+                <div class="footer_col desktop-footer-col">
+                    <h4>О компании</h4>
+                    <ul>
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Миссия, цели и задачи</a></li>
+                        <li><a href="#">История развития</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                    </ul>
+                    <h4 style="margin-top:20px;">Клиенты</h4>
+                    <h4 style="margin-top:20px;">Блог</h4>
+                    <h4 style="margin-top:20px;">Новости</h4>
+                    <h4 style="margin-top:20px;">Исследования</h4>
+                    <h4 style="margin-top:20px;">Вебинары</h4>
+                    <h4 style="margin-top:20px;">Контакты и реквизиты</h4>
+                </div>
+
+                <div class="footer_col desktop-footer-col">
+                    <h4>Поставка ПО</h4>
+                    <ul>
+                        <li><a href="#">Отрасли</a></li>
+                        <li><a href="#">Вендоры</a></li>
+                        <li><a href="#">Решения</a></li>
+                        <li><a href="#">Специализация</a></li>
+                    </ul>
+                    <h4 style="margin-top:20px;">Обучение инженеров</h4>
+                    <ul>
+                        <li><a href="#">Сведения об образовательной организации</a></li>
+                        <li><a href="#">Обучение по специализации</a></li>
+                        <li><a href="#">Обучение по маркам проектов</a></li>
+                        <li><a href="#">Обучение ПО</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer_col desktop-footer-col">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#">IT-консалтинг</a></li>
+                        <li><a href="#">Системная интеграция ПО</a></li>
+                        <li><a href="#">Локализация и адаптация ПО</a></li>
+                        <li><a href="#">Визуализация 3D моделей проектов</a></li>
+                        <li><a href="#">Инженерные расчеты</a></li>
+                        <li><a href="#">Лазерное сканирование</a></li>
+                        <li><a href="#">Техническая поддержка ПО</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer_bottom">
+                <span>2006-2024 © ГК «РУССКИЙ САПР»</span>
+                <div>
+                    <a href="#">Публичная оферта</a>
+                    <a href="#" style="margin-left:30px;">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
